@@ -2,7 +2,27 @@
   "name": "Fractus",
   "symbol": "FRA",
   "description": "Fractal intelligence meets blockchain — detect the invisible.",
-  "image": "https://raw.githubusercontent.com/MarcAico/FractusMetadata/main/logo.png",
-  "external_url": "https://t.me/FractusToken"
+  "image": "https://raw.githubusercontent.com/marcomars13/FractusMetadata/main/logo.png",
+  "external_url": "https://t.me/FractusToken",
+  "attributes": [
+    { "trait_type": "Origin", "value": "Solana" },
+    { "trait_type": "Essence", "value": "Fractal Intelligence" },
+    { "trait_type": "Category", "value": "Utility Token" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/marcomars13/FractusMetadata/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "BMAT7DrBHBEqxm8vxUwcYaKjKBdvGEM2uLH3XuztFawy",
+        "share": 100
+      }
+    ]
+  }
 }
 
